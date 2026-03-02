@@ -1,3 +1,3 @@
-# usth_secure
+# Usth Secure chatting app
+Not official
 
-A new Flutter project.

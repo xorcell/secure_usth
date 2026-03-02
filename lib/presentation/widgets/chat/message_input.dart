@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import '../../../games/rocket/rocket_game_screen.dart';
+import '../../../games/chess/chess_game_screen.dart';
 
 class MessageInput extends StatefulWidget {
   final Function(String) onSendMessage;
@@ -61,7 +63,34 @@ class _MessageInputState extends State<MessageInput> {
           IconButton(
             icon: const Icon(Icons.games),
             onPressed: () {
-              // game 
+              showModalBottomSheet(
+                context: context,
+                builder: (_) => Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    ListTile(
+                      leading: const Icon(Icons.rocket_launch),
+                      title: const Text('Space Shooter'),
+                      onTap: () {
+                        Navigator.pop(context);
+                        Navigator.push(context, MaterialPageRoute(
+                          builder: (_) => const RocketGameScreen(),
+                        ));
+                      },
+                    ),
+                    ListTile(
+                      leading: const Icon(Icons.grid_on),
+                      title: const Text('Chess'),
+                      onTap: () {
+                        Navigator.pop(context);
+                        Navigator.push(context, MaterialPageRoute(
+                          builder: (_) => const ChessGameScreen(),
+                        ));
+                      },
+                    ),
+                  ],
+                ),
+              );
             },
           ),
           Expanded(
