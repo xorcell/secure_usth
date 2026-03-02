@@ -454,6 +454,7 @@ class _ChessBoardState extends State<ChessBoard> {
         ),
         centerTitle: true,
         backgroundColor: Colors.brown.shade700,
+        automaticallyImplyLeading: false,
       ),
       body: Center(
         child: AspectRatio(

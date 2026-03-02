@@ -10,5 +10,6 @@ class ChessGameScreen extends StatelessWidget {
       appBar: AppBar(title: const Text('Chess')),
       body: const ChessBoard(),
     );
+    //return ChessBoard();
   }
 }
